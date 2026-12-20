@@ -2,6 +2,8 @@
 
 My home network, what I've built on top of it, and what I'm learning next.
 
+My other main project: [mainline Linux on a Samsung Galaxy Tab A8](https://github.com/jjbrendes-cyber/gta8-mainline), which has the USB networking, the IPv6 link-local fallback, the Wi-Fi driver and the network watchdog mentioned below.
+
 I'm teaching myself networking on the side of a full-time job. I use AI coding agents for the software: they write most of the code, and I decide what to build, test it on the real hardware, and work through whatever breaks.
 
 ## The physical network
